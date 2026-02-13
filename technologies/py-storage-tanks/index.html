@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Storage tanks - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../recipes/" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#storage-tanks" class="nav-link">Storage tanks</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#research-cost" class="nav-link">Research cost</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#unlocks" class="nav-link">Unlocks</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="storage-tanks">Storage tanks</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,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" alt="Storage tanks icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Technologies</td></tr>
+<tr><th>Prototype</th><td><code>technology</code></td></tr>
+<tr><th>Internal name</th><td><code>py-storage-tanks</code></td></tr>
+<tr><th>Source mod(s)</th><td>pyindustry</td></tr>
+<tr><th>Version(s)</th><td>pyindustry 3.0.20</td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>Adds more sizes of storage tanks.</p>
+<h2 id="research-cost">Research cost</h2>
+<table class="wikitable tech-cost-table">
+<thead><tr><th>Science packs</th><th>Count</th><th>Time / unit</th><th>Total time</th></tr></thead>
+<tbody>
+<tr><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="automation-science-pack icon"><span class="recipe-amount">2</span></span></div></td><td>35</td><td>45 s</td><td>1575 s</td></tr>
+</tbody>
+</table>
+
+<h2 id="unlocks">Unlocks</h2>
+<table class="wikitable tech-unlocks-table">
+<thead><tr><th>Recipe</th><th>Unlocks</th></tr></thead>
+<tbody>
+<tr><td>py-tank-1000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-1000/" title="PyTank (10 kL)"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFzklEQVR42r1We0yVZRxm/dFQbud+/86Vy+FyUFABCRM3FMQyU7ES0ekwATUE0QhIbiJyUTmBqGCQDKLizC5artJy5aLpzDJXzpSZttVqafO/3NrTnrd9M2sDUY7v9uz7znu+8z7P7/k973u+gAcZBr0hSq/TSAEPc+RnKx/pKteZvKXqpJJcfeG2tabVvOec38kbCtXK+gJ1TuESRWb2zCCL02GcmZJgmJKXHZpflqvK3V+py+EzfiOvWK0ptRsDw2QX5k5X5syMDcukgKdmhU7iMxTB+wkXwMqLFisGB18y9J3usP/49X7Xnx+2ROHIDifaNhjRs0W67C3UdVEkHZpQci74ZZdtxFdtwnc9URh+xYLjLU74WudjT30+ml/MxIm96TjfHS7m32u2nc/LUCVPCHlrgWkbF/75qBu9lbF4p0YDX2MKWrZXoa6uCTX1u7GlvB4DzfOEgMt94RjuduGDBtft9QtVLzwQ+e4ic+tPb0RCwOfB0L5FWJ6TgYqKKjTUVgvy5hYvxVCEEDbyph2D1RKOt0aCLSpcqq68L3JusYt98fhlKAJX+x240D9LVFmQP4cCRPUNje2EuC/bXIKdpUk40pZMp0Q2Pmtz4e3tbjCs4yJfkBIUOdxmuMmqfzvsAq/s/cGt4ew3RYjeH+rYhF7vRrTVLsPKRdGYkT4PlZtzcb53Kt6tt+BUmyRcaH1efc2kftRwzwKY5usDZlz1Jd0lYG+xVlSXmZEEW7gbU6dNR7THI5A1yyYcONW7CMPtdnzUJOHkHrtwYLBCiyVpIbX3RM4D5pNm3Q1ZAMmZAYaLi9Ja70Y7UjNzMCdzPgqf8aByjQsfN6pwsceK03vD8ekuiTuFORAC+svV2LxUMcIzZEwBPNHO7TfjyiELLg3E44eh2bg+aGcOZCEkEU70lUs4sVOJ3jI1rRaVC+Jms2jBkaZ4cOvy+9pVCvDQGjN4TUX6s2c7JXzb7RC2f9+fRAg7T3eYKUaIoEMUxarPHbCDv/mqU4NhrxYDVSa8Xp/I6pkbOiYEJMcEVYwqoK5Y2+wt0d9ieLjohYM2XOoxCAFnelLx+b5YktMdguQCdIziSE6hrJytYvXtpdGoWRuLyhUKzIgO6RxVQPEKlXdrroG9ps2yCJlIbMVzfem8MukCZ7o9GD4wFSc7puHY7gRBfrReywNL9L5zkw478rVY/7QKqZ7Q3lEFrFuqbFw5X/UHLeQeZk9pLcEqKYigGyT+outxEhMiA8d2WkXvfdvCBPmBEjVaC/RgUcvnqsd2gKdWVppmhH8uXIxppqUE28KAEbLdnCMYuvd3mEXVb72swWtbjYJ8T5EK1avUWLdQhyfSlIiQQkbPgEYdsjjSHvJqU4GFxymroRCCbRE43molofyZxHyO/eZ+Z+J5XpCcwRPWL05XIn26CkZtYEbAWIOvWHkL7De6yiSxzYZq7uBwnYw7cxTKlpFYrpo9Z+hk8qxUFRLcmiv3dA5wuGyK7vU5TrRvcoBCZNBaiiJ4T3CeQZOJafmWZxXIf1IJmTw1wQCzfnLduF42kxP0N3MXuFCzxgq2hGFiNv4DfncXMat+bq6SPRfk0+KtiHDoro/rv4DDrJ+0IS5KhcdSovlHI5JctfL/4DxJWfHyecFy1aLncW4TnE4LzNrgZQH3M1zSpF1cICLSISrJSjODruRlm2SQkNXKpLRbEEdF6MECRPIfZLB3XMhm08ETI65cXCahOEKQOR0azgkkuBW3Iy2BxQETMbh9Yl2BZxJjQhHlDAOvJKMgOkQxFMB5gs/ylT1gIge3kNUmXSOxLCLZE4YZsUECsjiDXv+NX17LOTR6h89gnQKD5IHWGA6z5BQwSTH8LBCqNLYH+Gso1cYNJJMFUIzJJgSB83qzGzxN/SbAYoua/W8BJLc6E8X1HxdcfwUFKzx+FUBCVkrIAghZwORgZYzfBDDZkXGptyyOxBtGa9zvvMow26bcNEruX8cr4G/ygBTGfC/qUwAAAABJRU5ErkJggg==" alt="py-tank-1000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-10000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-10000/" title="PyTank (100 kL)"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="py-tank-10000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-1500</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-1500/" title="PyTank (15 kL)"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="py-tank-1500 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-3000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-3000/" title="PyTank (30 kL)"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="py-tank-3000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-4000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-4000/" title="PyTank (40 kL)"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="py-tank-4000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-5000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-5000/" title="PyTank (50 kL)"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFI0lEQVR42rVXWU8bVxQ2abqpJVVqEhPjxBDbcRwveMbjJdjM2BhjezBeICwmDoMBgzG2CTuEQjA7QZSgbGpoXyKUpIsilDZ5aKU8VhV9rSr1D0R9rKqqVVW1pz4joz43Gl/p07227sz33XPOPeeM6FWG32PrpF2u5YD79Gv4uy1YWYIQFXtcv0qZb+fMLM6hhnOTuL69ZLLfylEeXPOCijlyE1a2I2wZdNNk00WqeqvRQ8ZxjRaZStv7dRrJ20UVkO619iOx3W6ew7nZRW3V19nmSaNxcTDB7hRVQAOteq8vSqxYSEWkwW5a9xj1z0OU7gXj0Cbxv/5u58LSmPF0UcjxZE5LmT6boGcw+Foctb/Wm63AeHzQGIz843T5vuAuu6fWJq2GxTH6fUHJMbACbpn0avx86faid21stPuPeE8E+hNtMJTq5OduLgy52dZ9h6X8ddyLs6ACHFSlAl2wsxTY3dnMQibVCitLQ7CxcZVfz4xHYXm2/Xvcj+QNtZJS4a7eiEHMuc8GQ0x5GbpgdW0VpqcmIZXsh74eDoazaR49XPR3r7/Jjc8IKuDeOqOc5gzL1fJ3K4YH2NjDx4/+3n+6DyikqyvGk8eirZDpqT/A/ICuElQAmn48aXlWYzpz76LVNLl5Y/XP3d27kMqkwOP1gsvFQJB1QyJKf4jJaGHEkBQJPVzKiuGJXvNn8c6a58uLk5BbnAfWzwJJEjwYOwEtTfbv0pxup85eyQouwCkra48FNA9mMvSzxdkobK8loDfGQJgleaTiNKR7PS9bA9QUBqzgAib69N0rw/r7YT/xyVAmAwtzaZ7Y7eJPD16PLY/6p5gDstwFiaA1YXxAq77Wrd2+7KtKsx7qCZp/dfMDsNqdYDRZgSApoMwWMBDmO7gfBSAEEzCd0l1iCFWOpdU3TUbFFAYf3v/koB/a2hjI1wVeRLjJ8enhyfHKCmaFgS5DSnpM3KhVyFJ2q3avk+uFO3eH4OP7TRCO2Hk3UCYdoHW2pqtbE+1KOZILJmA8bV2vkVY8vCAvn9ddUI5mh9v/2tvrhUd7YUgP0ZBOUmAxE+Bk6B9tpip3llOHMB0LJmBhpHoMTV8mFqfPKRXTePcHks1ofgw+/vQX7Q4gSeOX4uPHg1gZ8RlMSIIIwFNl+qiPNOqzV2QVsrlaxskT6gwEqNUaCPt0vAj5Gfk3KEB3ThK+ElH1CFqasean4sznHRHqAZ4aA48k/xPQEdJBc9j/siXIfHW64uRorU1xXdB8oFGdkpSJj1W1sNob2UQtIHouW6CrjYR4OwGDMQJamn1AUaYDafnJYCyiyb315hvHREIPdAPm/YCfhnq6GuocOmhvIngrVFUpf6o4dYJDkdiwiooxTpyUNGAH5PJ4MQlhHPD+7wppodZcedDsUz2xkYoNwU9f6PmV2Ig2sAFAYCCiCNV5A2+NaNDwM6mX3xSJSjoQ2MYJ+a0gxRhgvXVfIzlaAFPxoRWqCQLqXTWgVlY9zu9tPHLkyBV8RsiaoMQXEkbDCyTHq2i21WAK5gXojRTYrOZDAeh/Lg99HmKhBCjykMtk0h1MRHh6JNfqDSiAL0aa86of8nuuIQoC1HkIVpQk+MKjR49a0ArYBYVCQWi7FOHTsNVM/FJa+s6tAnk2j/48HBiMQgahGlFSUkJIJJLJAS7821B3I6hVim/R5xh4SI4oWMAnaF9QeJn0UAReN2zDkLzg78Y8IkiMv/lvg2IMNGvBJXIUUyB3FIjl//f78F+eTQ67tHHnGAAAAABJRU5ErkJggg==" alt="py-tank-5000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-6500</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-6500/" title="PyTank (65 kL)"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="py-tank-6500 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-7000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-7000/" title="PyTank (70 kL)"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFbUlEQVR42rVXXUyTVxjunPN3EwXm5g/4i6KCOiqVCgoEWVNKafmxhbZAW0qhtKVgWQtCSW0BCxaFOtAZ/+YynDNb4pJlMbsw2bLMK7NdbUucd+pull1osmQ3z/qc2F5v4fMkJ9/Jl57vfc7zPu/znsr+7yhWVuyrM9inDVbbjx0u05+crQ73vWqNcSi/sHi97FUOj3/0Yjg2B//oDBparBgaPYqevgp4ghEMT1xBm3MAynKV65UEV9U2JOau3kEwfA4tnX3QNvkQPWNG/6AlGfg0OjxDaLb6xHN3gdwiaXDSHp2aB0/v6g+i1RVAd18c0zETgqfaxNrZP4pGcxcMbR7U6C0vktsKJAPAE41EpxEYnRAAmq09MDnGEThtEAx4B2bh9kdgcZwUIFS6dix9Y/n3ya1ySQBsy8vvJgBfIAJrl08w0GYPpxkIx24yNQwuZt0JO5YsWXpv+TJZVLL8U2gEwEBcE0DkjDENYDgyg/oWpwhustvx5pqVX76+RDYsCQCWGcWVCkQGKEICYAoc3jFBv7bZBYO5FfZOPcqPrfpOMgY0NbpPeOqbd+LUQToFU+ONZIAaYAmSAZF/udIOVXnur9tzZeMSVUH17NB4ELfvhkQKvIMzguaBgBK+D6oFqP5Tk2hocwt/cLltGO7d+2zD27J4cnvWogFs2nE4MT4dwtm5iXTJMRAZ8Ae1YHqoD/oAU2AwnUCTLvtp7kbZqeT2nZyLBjB3bRQXb0Zg88Rg8w6yDNNGRFBkgO+ZBmVFO3I3L3u0eqXMw1JctCdo9EWJu/f6STXrXTBgsYcwMWlCj6+BTkhxkgVhRGq9E/m7Mh8lU0AR+pOzQhIAwfBpKj5dBfQBAtC3+Bic4ASA2kYXCvdk/vJSA45Fp6CoRJG4cdsP6iAFQG8ewGBUAECLfTDNAH2A4A4dyP6NAF6efsWiAJRWHUgsfNED6oAVwBQ0ucYwkeiAM2RFgysMOiVB0AlTDKzLkF1e9Ok5jC0HE1c+9VNoIkj7yBQ6TT5ctSgxrTsKT9cwAvGPRLMS/cDUKzQgmRF12BWJ2IchYTjB2DxGuvpxQ35UBI+VyTGvqECqW5ptXupAAKAVSwYgRT8BhAIj+CyvFLdK92Jh/0ZMbytmCVIbBCDm1pzNP7ECJANAEyIA5rozdh2eVi2+sa7GfOUKtBmMOG45iWqNia1aANiXt+Oh8AEpxtCAUlSBozchrl5m5zWcv67FH3+9jgcPl8HcqYWmMcrKoBEJS67P3fJsn4xVIMHwe8sSdEEGv3ErjPNzXoxFyvDt13IsXN8DW0exeBccdqe7Yvf+TBx5TfaxJL2gSa9KMPeXLtswFT8mmlCTXo6hMa24lLZaivhOgAqGOqHW9eJk304UHM66n9yeI0k3nExcQrf7PRTKj6BKbUFZRa1oPDU6rVgfVNShyVAJW3upMCZFaf7fOTlvfSVZO6bNEsDh0kpaLx2P9c7JsuOphRaajcVivWZt9g+SiZBWzK5HAHXaEgbnpOI5KTyyIdLR3VOSXOuwclXmz5KV4YGi/MTC53pEY9WIz1aSdgZluaVvwd3uWlyYL8fsvAZnz2uwevma35NbLZIA2L575wV+lB+n2KgDMkAAvJhQE7wHUqCxcyr0OCtTAKokAzCZUPPjpJgAeGoC4DWd/Z+0kx2yJISYsSrjSXKrWrIU+N0qcFJkBbt3YFdOAbZuLsDa9Xv4FNoI+NXi9CfqS7B104b73CsZA8YqBeoO7cI7mesEiHgoGcyhQLOliKyIU/M3VYVbBMD8vG0PJAOQmZXZTu/vddQ/fzdr7fPjNflPpmbUj8cn33+cehqNB592mWtecK7PzviH/4z+iwv+C5uPlkvXFlSSAAAAAElFTkSuQmCC" alt="py-tank-7000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-8000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-8000/" title="PyTank (80 kL)"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="py-tank-8000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>py-tank-9000</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../entities/py-tank-9000/" title="PyTank (90 kL)"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAC91BMVEUAAABuXEFwXUFyX0OMd1M3NTRAOS8vJxqIc1GznW9RRTG9qHYZFQ9FOSmijmQrJBx5Z05LPiy3onJgUDjSw4pzX0OMdVN/aUri2JlsWkHf2JvWvobawIfh05TAoHBkYV9UTEbw46DJp3Xx7Kff0JNqZ2X38avl2JliX19mXVNgXFliWlFeWVZcVVBlUjlZUUtAPDo9ODU6NTI4MzA3MzI8MCQyLSotJR4lGhMgFg4cEw0VDQhpZWNSTUrgu4NgXFv//77//7z//7n//7f//7X//rb//rP9/LP/+7L/+rD/+K/8+LL/9q//9az497T6967/8ar/8Kn/76j776j/7ab+66b27qj/6qT57Kb/56P656T/5aD36KT/4p/w56P445/84Z7/35344J/14Z//3Jv63p3w4Z7/2pr/2Jj52Zj/1pbo36Dx2pr41pX905Xv1pf60ZPp1pf4zpHw0JLq0ZP1zI/h1JXzy4/yyY7nzZDvx4zuxovhypDsxYvYzZPlx43rw4jcyY7pwonjw4nnwIflv4fbwYjjvYXdvYXguoPPwIjfuYLYu4PduIHauIHbtoDYtYDVtoHPuIHFuoPWsn7Ps4LUsHzRrnrPrHnKrHnNqnjKqHbHp3bHpHTDonK/onLAnnC/nm++nnC8nG6zmni5mWy0mGu2l2q0lWmxk2iskGWrjmSmkGSujF+qjWSoi2GlimCih2CghF2egluZflmWfFaTelaPeFqQd1SRdE+MdFGDdVuJcVCHbkyEbk2DbEuCa0uAakp1a2B9aElvZl16Y0R3YkV1YER6XDhpX1R4XDxxXEFkXFRsWD1jWEloVTxaU0xkTjViTDJeTTZTTUpfSTFZRjBPRT5URC5XQStRQCxHQT1NPitDOzdKOihDODFHNyVDNik8NzQ/NChCMyM4Mi0+Lh43Lyk5LSQ0Lio4KhwvKygyKSIzJxosJSAtIRcoIRsnHRUjGxUkGREhFg8fFhEgFQ0cEw0bEQsYDwgUCwURCAMKAgCu9nnNAAAApXRSTlMAAgoRIyMnLDk8SEtMVFdZW11rfIWJmKuzssLFydPa3Nzf3+Hh5+vs7e3t7e3t7e3t7e3t7e3t7e3t7e3w8Pn7//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////7piLGQAAAC/0lEQVR42lWMy4pcZRSF17785z+XOlXVt1RfTXdaQpuAJAgBgyhGcOTEJ/BJnDh34Ds48wWcKBk4EAdeEGIMUVu6W1sx3VWV6rqcOv+/PdXESNbesDbrW2zCc1FaqMsRRvVkGv5Pn1/t1kF888kRbv1w4R4O+vFZrP/56itmV1pPurHVGa0dnH3xz/SFD9nmVRhtvz//Zoh+Or3DVeuj/twACBZKX9oVE3n5nc18b9/tfWfDyt77OgZ7VtCtPTUjvXajulL/+nf7l/7T/tkwnvu5XRZ4/YCCEej8UO2v++HRVBqF3tFUKxCA9lvgOK9BrHR15eFsoiIqScGfTSZBASoDNsIJxxgq/ESkwgAYSMtKgzgt791bOZzWZmQGYm5WOVFN8rvfWpT9Gx/2d/xpWiRTaiTKzYgKOe+LD34T7mGwvpzHQdm7XkoTOlUVp4lPfJqFj3uSf/Lz0en27vSE13fWyFgcO2V2SZqnRdH5VDkar2b3bw76k63l/UczgFkhSZL5RChAwUVxNnhbaDJ5fOJnCqgIJeyzLE/VQeFaxfDBdrn55Rubh+vDP+ZCrOwldZlPHZjh20U7PBjLrc7y3fG11+DT1KdJXpRNg5lVtN2NSB7PVr6/OY6d89wLpyxJ5hIvWQEF1mN5wu70d7i968fHHThRlzTbvOm2lxRC3bUxKo969CNQMiek4tjnjlaLeqTd48/fvX1e1zNUyrVG9swkzqVOUEaQDr+6c7u7cV45yyI8o6Gi6lXBxeopWKtXX89suTudVYYacMzsRJSZuOcV0GQLF9zpnbk0DCSgIcLMaKzbmwOm8QKZua04s6UYsSBExMxJuaGh8tA4CxNP5U7/iFfGZgRCQzlZ6kpFHEkR40QD2p1Bq/VnbQCpqmuV3uZGKaCRIQBMEl7LBlUEp7nzgrgol6OgUK7mHF3IENvtGAkMmFkdDZ6DKRduBDiWi5yNmC4psOAxzGfQ5Y1UERWIILK4cCPYwsPTOpS0u8FzAMYTn8CMsIB2OcGi9f8FhL8xJYC57QYAAAAASUVORK5CYII=" alt="py-tank-9000 icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>storage-tank</td><td><span class="recipe-empty">-</span></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Technologies index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Extract lighter gases from glycerol - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../technologies/" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#extract-lighter-gases-from-glycerol" class="nav-link">Extract lighter gases from glycerol</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#obtaining" class="nav-link">Obtaining</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="extract-lighter-gases-from-glycerol">Extract lighter gases from glycerol</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFeElEQVR42sWXS0wbVxSGUTddVFWldlGpiyaLKIu06ipCbRbpJlUWSGlWWURCiqpkQVRlw6JBolLSBVLFKzjmYeJYFEog0CBIoCCeAVqguOE1gA0YsMf2eB4e2+MnGMLp/BfZrUuqRrxypaO5vrbn/85/zr1jZ73OiEfcpzdjygdZb2qorqGasMpdeSPiiYjzhGe2weV3DrZyc3++dewA8fDSt06rgSRHZywRlT47VvHNDfWjgHt0en2imOSVpxQNrZmPOXtXgWhrJQB4F+opFlpNJKLrXx6LOOwOev9QPDMPyDVrIH6qjOKaQ4dwjCSirneOWJx/N+CbHlX5QSbstlczCL+nnzYT8o7qnSg9UgAIRJQFEubNxHNGBuC2GUmwm2krqVFY4aJ6fH0k4gr/+5WgYE1q0hjLXliqImGtmoVnuYL0XUHJjQD5XYPL2KKHKo4TT7A/mUetkS3ERb4mHcK6kVRfN2EEvROkOHstyYTv7UMRxyEjOnoqUHdkKSwamajEmxBpAJmvp+2tCErBdsahlSKirn3hXjQrifgKBbydJDqMu+KeTADfei1txN2EoTqfk8/e/AJNe+DsZVevQVhtoJcUYVlKrkpSvBkAuvhuP0Q1jjASYZ5wSkZULhf3OFDt+cUqjxbsp+2kn/yehyR7q0jxmRiE/C8XwsFxop1t1ow4J6S1tv4DNSQycHI/Uiw8ThuJNfJLZj1MuAICkYYAgKaO0s7OFusFH9dIbs6kHOhpqfDtJe6lUh3ASugBCKciEwIu7AXgZ40x2d1+d98AgqPmEfY4HIjHFkgV63ZDqWfhly0AQTkAgBLoANt/A8zcT3qWa6r3DSC5LA8BEAkMMIiA0ECq16LHTxSQHlNAaSS/UgcX0BuAZD3gXJun5vr71PL4Z+rq6qK+vj4aHByk9vb2cFNTE/X09LDXQ0NDW93d3bbW1ta8VzarFhj5DiUIyr9QSP2VAfjdtXqYKSA+oqD/CQXUJjihQ1hYn3Bzc2Qymaijo4PGxsZoZmaGbDYbrays0NTUFA0PD2es4To5OUmdnZ3VeyDwiPWt18QhCkFkjewRmIcCHYCAE6wkC1wzlZaWUltbG42MjDCY1dVV8ng8JIpiGgJXnudJEAQWTqcT64AuAETm00989tS3eg+igIAbTDSkPoMrgEi7YDQUksViYRZbrVYm5PV6SVVV0jSNiXIcx66yLFMwGGTvSZLEQEdHR6MtLS2fZ7gQC3M5kqtmU3FVwXqUARAASImnG/GHu99TY2MjDQwM0PT0NG6KzJlQNBpFtrAcjqSgEJgDKuVCeQYAHiqa/3kJmszvecB6gIVgRqABcTYwgDt37uwBgCgEUgApB7AWCoUQKQB8B037255m3ErI78W0yVrUGtsQOwEwEEXAAURBQQE1NDSgBGgsZIsbw2KIoNb/BEMZEJhjDWWDA7NZrxr4uYVfwuHQMA/7Eak+wFEdi76g/Px87AA0IbqdWWq32yEM2xnQ+Pg4c8HhcGAdAXGsse/o27T7f/8PxCO2b2KatS6mzYwkosu9yQ3x3suteM61a9fEkpISuAArsROQFXYDxDHHmQAIOAFRBObYssiejEZjftZ+x4ULF6rggsFgAARuCEGAQIDN9UMnfRBhHYE5PltZWblYVFR04iAAH166dGkJvVBeXo4tCUtREghgjhKhUQGCdQRbr6ioiN2+ffurrIOOs2fPnsnJybHevHmT7YqysjJkxoSLi4uxhitcwjp7v7CwULx169bh/cfMzs5+//z58wUAyc3N3QFMXl5e8urVq7O6Q06sXb9+PXnjxo15fV6ur5/OOooBkFOnTn168uTJ7IsXL36CEp07d+5jzC9fvnwGr//ru38BYP+WFfQYImkAAAAASUVORK5CYII=" alt="Extract lighter gases from glycerol icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Recipes</td></tr>
+<tr><th>Prototype</th><td><code>recipe</code></td></tr>
+<tr><th>Internal name</th><td><code>glycerol-hydrogen</code></td></tr>
+<tr><th>Source mod(s)</th><td>pycoalprocessing</td></tr>
+<tr><th>Version(s)</th><td>pycoalprocessing 3.0.44</td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>No localized description available.</p>
+<h2 id="obtaining">Obtaining</h2>
+<h3 id="crafting">Crafting</h3>
+<table class="wikitable recipe-grid-table">
+<thead>
+<tr><th>Recipe</th><th>Ingredients</th><th>Crafted in</th><th>Time</th><th>Products</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="../../recipes/glycerol-hydrogen/">Extract lighter gases from glycerol</a></td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEUAAAD8+/H59+359+j59+v59+349OT28t3x68Tz7tDn3pvy7Mzz7dP389bo27L6+evz7tHq4qLl16fq5JzfyI79/Pb8+vD59+f28dv079Hz8Mbx77rw7LDv66jv5MDt6qLs6Z7t56Ps6Zvs5anr55ns5Jzr5Jnp4Zjo4ZTm3ZLn2Kjl2Jbj1ZXk1JDkz5zizpFugDqtAAAAFXRSTlMABAogLTFHUniNmZqrtLrR0OPm8/sfFsyrAAABYElEQVR42n3Sy04cMRCF4b98afcFAhMRRSSQ93+zLLJAihDMdNt1WMCiuzUztfFFn4/lktlVYldhtxzDdZC6dB10dFdB/sP3fA2UBGUL4uaCH8O31OZ2KSGMN7SsMVwCZcgNQlcugHKfkfyg+3IWxMkPDTyGOsVzYOoK8lprpJvOgP7J72p1YMCfevbPjHfHOC4ASked0km7hP6nRkcAGP6r3yWk28VvmzDAZqex+CYhPzZD7gIwmOlYgzgsCnJwAb2h3yVuwHPFqn8KAeg5rUHwigHuuPgsW//BoAzVHOPrzH4QhhFczZ2TwBrrBMeCkaASHAdDm2fKLdrXTDNYh2vTqOUm1tQ8VEyenYf2912rK9rRSLMAZClOi3xumwS1MaQGMssxlLL8e9UW6CBSthgSZu7zy7JtB0yPLRng4Cwvr+yB9Q+QEHK1/29iD6AME4D8/XiCMwDLMcVW26LV5gcwUaKPHMT3LgAAAABJRU5ErkJggg==" alt="glycerol icon"><span class="recipe-amount">20</span></span> <span class="recipe-op">+</span> <span class="recipe-comp"><img src="data:image/png;base64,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" alt="water icon"><span class="recipe-amount">50</span></span></div></td><td><span class="recipe-empty">-</span></td><td>4 s</td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEUAAADZ18LNyq7PzLHPzLH39/OopHbDv53t7OPHxKT08+3Cvpu1sIbPzLC5tY3l5NW5tY309O7e3Mr39/L08+3EwJ/x8OmxrIDj4dKkn2u/u5fEwJ+gm2b6+vf19fDw7+ft7OHq6d3n5dfj4dHf3cra2MLU0rnPzLDMyazIxaXEwZ/Au5i6to+1sYaxrICuqXp035HgAAAAL3RSTlMABhcuQURIWGRujJGcpKutvMvM0NHT1dbY29/w/P///////////////v///////m5QEWwAAADrSURBVHja7dJBSwJhFIXh95xPnNG0KdFq0YxW9P//VYugyAhEnPluMIgZ4a5dPXDhwjmbC5d/vyRxrKxKE5xUNXWzXF6VJ2Jf1nVT361WD5U5+FrL2QRCiFhclD8L0+uxACGheVON9K2QZnPRp5bJwc19pcMVqZgvCgIhbGHJYsYuAhLF2Wo6BGNwn9th43GabjtUPEbulCNCAUK2siyUB690b/L5bUS0RAiBLGm/4hfeU8RHjGT13JMsIRxP640AF5MhTEHaDwDPab3JiF4qMwPKYbDbkk3u3LapzRwTLgaDIglxii3rT371J5wdPUFDufFbAAAAAElFTkSuQmCC" alt="hydrogen icon"><span class="recipe-amount">300</span></span></div></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Recipes index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

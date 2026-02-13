@@ -1,0 +1,421 @@
+:root {
+  --wiki-bg: #ece8db;
+  --wiki-content: #f8f5eb;
+  --wiki-border: #bcae8e;
+  --wiki-heading: #2e2516;
+  --wiki-link: #125a99;
+  --wiki-link-hover: #1f7cc9;
+  --wiki-header-a: #2b1f10;
+  --wiki-header-b: #5e3e1d;
+}
+
+html, body {
+  background:
+    linear-gradient(0deg, rgba(0, 0, 0, 0.03), rgba(0, 0, 0, 0.03)),
+    repeating-linear-gradient(
+      0deg,
+      rgba(120, 104, 72, 0.08) 0,
+      rgba(120, 104, 72, 0.08) 1px,
+      transparent 1px,
+      transparent 32px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(120, 104, 72, 0.08) 0,
+      rgba(120, 104, 72, 0.08) 1px,
+      transparent 1px,
+      transparent 32px
+    ),
+    var(--wiki-bg);
+}
+
+.navbar {
+  background: linear-gradient(90deg, var(--wiki-header-a), var(--wiki-header-b)) !important;
+  border-bottom: 1px solid #8a6b3f;
+}
+
+.navbar a {
+  color: #f2ecdc !important;
+}
+
+.navbar-form .form-control {
+  border: 1px solid #9f825a;
+  background: #f7f1e3;
+}
+
+.md-content__inner {
+  background: var(--wiki-content);
+  border: 1px solid var(--wiki-border);
+  box-shadow: 0 8px 24px rgba(32, 25, 13, 0.12);
+  border-radius: 6px;
+  padding: 1.2rem 1.5rem 1.5rem;
+}
+
+h1, h2, h3, h4 {
+  color: var(--wiki-heading);
+}
+
+a {
+  color: var(--wiki-link);
+}
+
+a:hover {
+  color: var(--wiki-link-hover);
+}
+
+.factorio-infobox {
+  float: right;
+  width: min(360px, 100%);
+  margin: 0 0 1rem 1.2rem;
+  border: 1px solid #8e7a57;
+  border-radius: 4px;
+  background: #f4efdf;
+}
+
+.factorio-infobox-title {
+  font-weight: 700;
+  padding: 0.45rem 0.7rem;
+  background: linear-gradient(180deg, #d7c8aa, #cbb892);
+  border-bottom: 1px solid #9f8a66;
+}
+
+.factorio-infobox-image {
+  padding: 0.55rem 0.7rem 0.2rem;
+  text-align: center;
+}
+
+.factorio-infobox-image img {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  border: 1px solid #a89472;
+  border-radius: 4px;
+  background: #fdf8ed;
+  padding: 0.25rem;
+}
+
+.infobox-table {
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+.infobox-table th {
+  width: 40%;
+}
+
+.infobox-recipe {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.infobox-recipe-name {
+  font-size: 0.86rem;
+}
+
+.recipe-energy {
+  color: #5f523c;
+  font-size: 0.82rem;
+}
+
+.infobox-recipe-flow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.recipe-comp {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 1px solid #a89472;
+  background: #f9f3e3;
+  border-radius: 4px;
+  padding: 0.15rem 0.22rem;
+}
+
+.recipe-comp img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.recipe-comp-text code {
+  font-size: 0.72rem;
+}
+
+.recipe-amount {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.recipe-op {
+  color: #64553a;
+  font-weight: 700;
+}
+
+.recipe-arrow {
+  font-size: 1rem;
+}
+
+.entity-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(34px, 1fr));
+  gap: 0.22rem;
+}
+
+.entity-icon-card {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #8d7b5d;
+  border-radius: 3px;
+  background: #f8f2e4;
+  width: 34px;
+  height: 34px;
+  overflow: hidden;
+}
+
+.entity-icon-card img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.recipe-grid-table td {
+  min-width: 120px;
+}
+
+.recipe-grid-table .entity-icon-grid {
+  grid-template-columns: repeat(auto-fill, minmax(34px, 34px));
+  justify-content: start;
+}
+
+.recipe-empty {
+  color: #7a6f58;
+}
+
+.wiki-spoiler {
+  border: 1px solid var(--wiki-border);
+  border-radius: 4px;
+  background: #f7f2e5;
+  padding: 0.25rem 0.45rem;
+}
+
+.wiki-spoiler summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #5c4d34;
+}
+
+.wiki-spoiler[open] summary {
+  margin-bottom: 0.35rem;
+}
+
+.wiki-subtitle {
+  color: #6e6148;
+  margin: -0.2rem 0 1rem;
+}
+
+.wiki-home-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.8rem;
+}
+
+.wiki-home-card {
+  border: 1px solid var(--wiki-border);
+  border-radius: 6px;
+  background: #fbf8ef;
+  padding: 0.75rem 0.95rem;
+}
+
+.wiki-filter-wrap {
+  margin: 0.3rem 0 0.8rem;
+}
+
+.wiki-filter-input {
+  width: 100%;
+  max-width: 460px;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid #9b8b6c;
+  border-radius: 4px;
+  background: #fffdf7;
+}
+
+.wikitable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wikitable th,
+.wikitable td {
+  border: 1px solid var(--wiki-border);
+  padding: 0.36rem 0.5rem;
+  vertical-align: top;
+}
+
+.wikitable th {
+  background: #e7dcc5;
+}
+
+.wikitable tbody tr:nth-child(even) {
+  background: rgba(239, 231, 214, 0.45);
+}
+
+.wiki-catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 0.6rem;
+}
+
+.wiki-catalog-card {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  gap: 0.6rem;
+  border: 1px solid var(--wiki-border);
+  border-radius: 6px;
+  background: #fbf8ef;
+  padding: 0.5rem;
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.wiki-catalog-card:hover {
+  box-shadow: 0 5px 16px rgba(32, 25, 13, 0.12);
+  border-color: #a48f6c;
+}
+
+.wiki-card-icon {
+  width: 54px;
+  height: 54px;
+  border: 1px solid #a89472;
+  border-radius: 4px;
+  background: #fdf8ed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.wiki-card-icon img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.recipe-comp-link {
+  text-decoration: none !important;
+  color: inherit;
+}
+
+.tech-cost-table td,
+.tech-unlocks-table td {
+  vertical-align: middle;
+}
+
+.turd-meta-table td {
+  vertical-align: middle;
+}
+
+.turd-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.6rem;
+}
+
+.turd-option-card {
+  border: 1px solid var(--wiki-border);
+  border-radius: 6px;
+  background: #fbf8ef;
+  padding: 0.5rem 0.55rem;
+}
+
+.turd-option-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: #3e321d;
+  margin-bottom: 0.35rem;
+}
+
+.turd-option-icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #a89472;
+  border-radius: 4px;
+  background: #fdf8ed;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.turd-option-icon img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+}
+
+.turd-effect-list {
+  margin: 0;
+  padding-left: 1rem;
+}
+
+.turd-effect-list li {
+  margin: 0.2rem 0;
+}
+
+.wiki-card-icon-fallback {
+  font-weight: 700;
+  color: #9f8f74;
+}
+
+.wiki-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.24rem;
+  min-width: 0;
+}
+
+.wiki-card-title {
+  font-weight: 700;
+  color: var(--wiki-link);
+  line-height: 1.2;
+}
+
+.wiki-card-id code {
+  font-size: 0.82rem;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.wiki-card-mods {
+  font-size: 0.82rem;
+  color: #5f523c;
+}
+
+@media (max-width: 900px) {
+  .factorio-infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 1rem 0;
+  }
+}

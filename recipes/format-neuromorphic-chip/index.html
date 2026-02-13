@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Format neuromorphic chip - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../technologies/" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#format-neuromorphic-chip" class="nav-link">Format neuromorphic chip</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#obtaining" class="nav-link">Obtaining</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="format-neuromorphic-chip">Format neuromorphic chip</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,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" alt="Format neuromorphic chip icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Recipes</td></tr>
+<tr><th>Prototype</th><td><code>recipe</code></td></tr>
+<tr><th>Internal name</th><td><code>format-neuromorphic-chip</code></td></tr>
+<tr><th>Source mod(s)</th><td>pyalienlife</td></tr>
+<tr><th>Version(s)</th><td>pyalienlife 3.0.62</td></tr>
+<tr><th>Produced by</th><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/data-array/" title="data-array"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEoElEQVR42u3bUUhbVxzH8YwSqLjWboTK9EGxwaHUwurA0jCoIKMM9lKWF5m6BwcO5osDGX0ozD7UDUGkPihIwDAmFDuQ2cFEkD1sRISKrpNiSsbIENqBo/MhY829Z1/hPBzOQ865MblLmvuHD1GTm5Pf/5x77lUwFFRQQQUVVFBBBVWO+vhq52k0og0x9GMcc0hiSUpiFmOI4wpa0YhwtYZvxhAmsYAVbCKDI+ThwEUez5HGT1jBAibRj0g1BG5EH5LYwVOIEsniIRYQQ6RSQp/Fu0jiEOIEXAhLTzGLPpz+v2Z7HJtFBHSN4dXXwtCcDYzhrB/BI5hCxhCgmFl1PRzrQGge4zZeLddS/xRZCIVhdpTn/ZPGUMlODXmObxpmQF+qTomDO5ILWDV6A7GTBA9jWg9dxFLPI4Nl3MQIBhDXDGAEE/gOWZvVZXjNv5goJvwVbGohHMtN7QhpTCOGKBo9jn8KzXgTfVhABjkPjchDSGuI2g4+gJxhebnqANIO5vA2TtlF9dyUGJJ4rH0Wx2JVHuJ90yCT+htYLLMHGEbY5/uPUWzooS2uGiMhveSsTRneSO/0z4aO+tGIMOLY0cLmDafETbSrb5TxeBc27OUy4/zeFkELejCIO0hK32AetzCIbrTgdY8rYgyH+mQVsKO+wW313r3AJWdF2UxswzfgGuIYxQzWsSvtYQurmMEobuAd1HlcERexpuaQhCaLcf3gKNL6ri/lMeIhdD0+wTy2IYqUwiwGp7//7BUPjRjXl77iFzSHZBVqgqt0q88y+FUsYx/Cgqs8ouBr93AXLZZNiOM5hOIhmo3LSDkdNhG1CH4JSeQhFA5cQ0BjgzQ5zKDD8n4mC4E02rycS3NotNjcZgwf2hzcfpXojZhEvUWWBURDpSy5qe1BSHn1Q2qz7morwhjYwIGQdnEt5Gcx4JQe1vB4Em6hsaQcJvwIXoclfSYUrmEmD7COe0hgXlrEPfyIPyE0jiQMe0oC9eUK34KUcReXj4otfI442i3GuYh+3MKvpv1F0i+db5SjAVH8DQHHMOM5LKIHDScYM6JcWvPqWAWakC11A/TZOTBsaMu4VIaxe7CuBtcI7CNa7n2gA1kI5LXO3/BhHxrV9wklfJtfV4Godre3qg3uxyRsQUjbyrL39UMcYB5hq4O+/KEZXfgQU0hgEXfwATrR5OGXrFXsq7fHfjehGxFD6DO4jgT+gjB4hrvotRi/DW+FKrXkrKYgirSK66FqKhn8PJYgDFyLn7lI4Fw1BD+DbuyqASRhwS3wfQqdqKvkBnQhZQijPJrDa9bQWskNCKMbT7zMvim4tItOhKvhVGjHbxB4IanBjuTzj6QsXhRYLY8MM1+xp8MzCCXcE8yiG3XHf+c7dvw1epFAFkJBo2hoVRZLVmlCAuctjmnFt5Dh+b6qS975FXHcR4aZr6p7glgRx/XiXOhlre3Xui5gCINoCtVSydB/QEhpvFcr4S9DQPcPLtRCA+5DwIXQfFULDUgVaMCDWmjAFxCSKwlpuBYa0KRsgKptNNTSRngf29LXtXgpvIxhDKEj+OeCoIIKKqigggrK7/oPPXnYUrqoTxUAAAAASUVORK5CYII=" alt="data-array icon"></a></div></td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>Format and reset the neuromorphic chip.</p>
+<h2 id="obtaining">Obtaining</h2>
+<h3 id="crafting">Crafting</h3>
+<table class="wikitable recipe-grid-table">
+<thead>
+<tr><th>Recipe</th><th>Ingredients</th><th>Crafted in</th><th>Time</th><th>Products</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="../../recipes/format-neuromorphic-chip/">Format neuromorphic chip</a></td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="empty-neuromorphic-chip icon"><span class="recipe-amount">1</span></span></div></td><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/data-array/" title="data-array"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEoElEQVR42u3bUUhbVxzH8YwSqLjWboTK9EGxwaHUwurA0jCoIKMM9lKWF5m6BwcO5osDGX0ozD7UDUGkPihIwDAmFDuQ2cFEkD1sRISKrpNiSsbIENqBo/MhY829Z1/hPBzOQ865MblLmvuHD1GTm5Pf/5x77lUwFFRQQQUVVFBBBVWO+vhq52k0og0x9GMcc0hiSUpiFmOI4wpa0YhwtYZvxhAmsYAVbCKDI+ThwEUez5HGT1jBAibRj0g1BG5EH5LYwVOIEsniIRYQQ6RSQp/Fu0jiEOIEXAhLTzGLPpz+v2Z7HJtFBHSN4dXXwtCcDYzhrB/BI5hCxhCgmFl1PRzrQGge4zZeLddS/xRZCIVhdpTn/ZPGUMlODXmObxpmQF+qTomDO5ILWDV6A7GTBA9jWg9dxFLPI4Nl3MQIBhDXDGAEE/gOWZvVZXjNv5goJvwVbGohHMtN7QhpTCOGKBo9jn8KzXgTfVhABjkPjchDSGuI2g4+gJxhebnqANIO5vA2TtlF9dyUGJJ4rH0Wx2JVHuJ90yCT+htYLLMHGEbY5/uPUWzooS2uGiMhveSsTRneSO/0z4aO+tGIMOLY0cLmDafETbSrb5TxeBc27OUy4/zeFkELejCIO0hK32AetzCIbrTgdY8rYgyH+mQVsKO+wW313r3AJWdF2UxswzfgGuIYxQzWsSvtYQurmMEobuAd1HlcERexpuaQhCaLcf3gKNL6ri/lMeIhdD0+wTy2IYqUwiwGp7//7BUPjRjXl77iFzSHZBVqgqt0q88y+FUsYx/Cgqs8ouBr93AXLZZNiOM5hOIhmo3LSDkdNhG1CH4JSeQhFA5cQ0BjgzQ5zKDD8n4mC4E02rycS3NotNjcZgwf2hzcfpXojZhEvUWWBURDpSy5qe1BSHn1Q2qz7morwhjYwIGQdnEt5Gcx4JQe1vB4Em6hsaQcJvwIXoclfSYUrmEmD7COe0hgXlrEPfyIPyE0jiQMe0oC9eUK34KUcReXj4otfI442i3GuYh+3MKvpv1F0i+db5SjAVH8DQHHMOM5LKIHDScYM6JcWvPqWAWakC11A/TZOTBsaMu4VIaxe7CuBtcI7CNa7n2gA1kI5LXO3/BhHxrV9wklfJtfV4Godre3qg3uxyRsQUjbyrL39UMcYB5hq4O+/KEZXfgQU0hgEXfwATrR5OGXrFXsq7fHfjehGxFD6DO4jgT+gjB4hrvotRi/DW+FKrXkrKYgirSK66FqKhn8PJYgDFyLn7lI4Fw1BD+DbuyqASRhwS3wfQqdqKvkBnQhZQijPJrDa9bQWskNCKMbT7zMvim4tItOhKvhVGjHbxB4IanBjuTzj6QsXhRYLY8MM1+xp8MzCCXcE8yiG3XHf+c7dvw1epFAFkJBo2hoVRZLVmlCAuctjmnFt5Dh+b6qS975FXHcR4aZr6p7glgRx/XiXOhlre3Xui5gCINoCtVSydB/QEhpvFcr4S9DQPcPLtRCA+5DwIXQfFULDUgVaMCDWmjAFxCSKwlpuBYa0KRsgKptNNTSRngf29LXtXgpvIxhDKEj+OeCoIIKKqigggrK7/oPPXnYUrqoTxUAAAAASUVORK5CYII=" alt="data-array icon"></a></div></td><td>10 s</td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="neuromorphic-chip icon"><span class="recipe-amount">1</span></span></div></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Recipes index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

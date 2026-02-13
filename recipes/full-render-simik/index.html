@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Full render simik - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../technologies/" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#full-render-simik" class="nav-link">Full render simik</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="full-render-simik">Full render simik</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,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" alt="Full render simik icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Recipes</td></tr>
+<tr><th>Prototype</th><td><code>recipe</code></td></tr>
+<tr><th>Internal name</th><td><code>full-render-simik</code></td></tr>
+<tr><th>Source mod(s)</th><td>pyalienlife</td></tr>
+<tr><th>Version(s)</th><td>pyalienlife 3.0.62</td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>No localized description available.</p>
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Recipes index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Solar concentrator - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../technologies/" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#solar-concentrator" class="nav-link">Solar concentrator</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#obtaining" class="nav-link">Obtaining</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="solar-concentrator">Solar concentrator</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEmUlEQVR42uWWbUybVRTHEYtzE4gwDCrogDFJlmWAiDFpliUGsDF1H7Zo3OQD0QQJsEkGGIEUmV3WMnBExlo3UMbbgAnIy0I7DAy2QkHAIljaEoMUCbAIWc3o0kkE/09yl5zclK4DE2N2kl8g/3vuPec5zzn3qcf/wtbX158EYqAAPeA3sAzuACvQgRIQB7b928EPAwNw16bAR0C01cBBQAOo3QejoBIoWUXKgR7cA9SGwN7NBo8Bv5PD/gAFYI+LPS+Bk8BK9tmA5FGD72cBH1g9CHTSE88CPyDi1rzBebLfARLcDb4TWMjmXG79ACu/CdxmiU6BBiABnsT3Q7BGKrjbnQTKSfACogeDa+Bhdh18Bc6xfclkTfuw4G9QZ6Lv5frhLtCAYnAWtLFx5K2A7f+WaIddJVDNnP4GrzLNH5jJAQ1gF91H/IzEbwkceNCcJMHejYIHEqerRFeRQxUukj/JTUwMt15CHm6fswMOkQOOMO1lcJdpPS6Cf8YFf43pEvA6+19MfNKcHXKKLdpBsKCtra19TDYlOOmX78AN8BcJHsvW32SakozmHNMqnSVQxxZ/BSKmXWLaAvAlvnvAn2CdLzvxGWG6hkl0Im568EZGzEC075lm5HxTAW/nOJ/rTB/i9DZgBk9RnQYbJ1oDrQrRjwDePuHO0zFdRyZBDEJB8+rq6jN8AipSbm+myZm2DF7kruGrJHgv94q2k9tUDYLI2vMgCHh5bFRWcgfEgk83mHsRWxfT7z8X6ASIVl244Kk8c2bHcwEBIpdfP+7+37IJZf6mouKF+itXxNVVVQebmpreHR4ePjYxMeHnLAFP8DMQzLSVXzXsPZ9wOBzKpaWlwvb29ks1NTVlFoulGPr5lZWV9wuVSi9nGzO4y2JTptfr40wm08XBwcGLjY2NZSqVSm00GnULCwu6kZGRU52dnUe7u7uT+vr64uLj431pAr6s4wWzbebXjPC+CwsLD6alpX2ZkpJSjwRaEbzTbDbfGhsbG6yqqipXKBTJ1dXVZw0Gg0Iul0fT/fyIGVn3u225ublhCPQBgpTJZLJWnU6ntVqtvXjv+tHR0R+FZFCJa6hQEypTEh4e/oqzV1FMkjCB/e4mEBkZGdDS0pKE96yZm5v7AfSgF8ZnZ2eNi4uLU7jep+12u9FkMnfh6b/w8fHZ4ewc/ht+D8jYrLs0qVS6HU+eZrPZbk1OTvbNzMwMoRGtePpfBgYGLP39/dN1dXU/ZWdn1+bl5R0S/F1182lA7TZQAynYDQLAThAC4kCF8AGLiowU19bWlKvV6rbm5uabaLbe+fn5yY6OjumsrCxzYmLiaEZGRoVWq30Lyfp4uDJ28Djg7T64A5aBg+iyqKioXampqVmZmZlfFxUVNXV1dbWCGxqNRl9aWtolNCIm5DgSfDshIcHbnbn2AkdBD7ADVyb7PD8/EKWNf0cqTcffyzk5Odr09PRWYTLA8fz8/PeQnDQiIiImNDT06Ue5YEQgGiSzRq0El0EJSAWxYJtwyZyWy/0kEkk0AhwLCwvLCgkJSfL3949G0+3DUQLBrAH/c3vC47G3fwCZQMrgx/vrcwAAAABJRU5ErkJggg==" alt="Solar concentrator icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Recipes</td></tr>
+<tr><th>Prototype</th><td><code>recipe</code></td></tr>
+<tr><th>Internal name</th><td><code>lrf-steam-2</code></td></tr>
+<tr><th>Source mod(s)</th><td>pyalternativeenergy</td></tr>
+<tr><th>Version(s)</th><td>pyalternativeenergy 3.1.37</td></tr>
+<tr><th>Produced by</th><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/solar-concentrator/" title="solar-concentrator"><img src="data:image/png;base64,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" alt="solar-concentrator icon"></a></div></td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>Perform heat transfer between heated salt and water to produce high-pressurized steam.</p>
+<h2 id="obtaining">Obtaining</h2>
+<h3 id="crafting">Crafting</h3>
+<table class="wikitable recipe-grid-table">
+<thead>
+<tr><th>Recipe</th><th>Ingredients</th><th>Crafted in</th><th>Time</th><th>Products</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="../../recipes/lrf-steam-2/">Solar concentrator</a></td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEoklEQVR42tWWD0zVVRTHL48fBGSkrGCIRBItImeJIRDBA+KfVMAD5b8+4CEPgQieaC+HSpKJ0fgTiMpDXkNZbKyM5jJaIzdrTWfToc1/NPdGOp09ragxbXU6T8/a2a/fe6CQW2f7bO9977n3nHvvufd3xf/C3LRVzkgUsh0ZQS4iVuQ6YkG+RlqRBOSB2Q6eiZxAYJqcR0oQaaaB/ZBDCDBuIt8hZqSJVsSEfItMynyPIiH3GnwpMs4Gu4Y0IEEO+vgjBtoSIH5GUu42+LMUEIgPER+FmpiLzEMkWdscpIP1n0SSphvcCznHOm+UtUfT8p9BrlKi55EBJAVRMd8S5C+2gkHTScDEgjcwfQFykHRHDCPtSAv1K2Ntn08VPII7Mz1EVg8TVJzvIe8iQ8gNhWQaqH8v0zIdJdBHTn8ioWxLzrIBBpAAO1t3mvn9hESz4rxO+mF7wX2Y0yDTu9ig2x0kb5CdmKWy9lY2uUVKA6SxAbJIewyZIG3EQXCjLPjzpKcgy+h3FPOpVBrkLWr8HVlAmp51SlKol0HkK+QWCx5G7fGkNbGj+SNpZqUE+qlxDJFI6ybtCuLJfIOQXxCQLzvzOU76IZL4iTgi5MaO2AmmHSDttMy3gnROi8xnmPSjMn0IOSsVlLlynQcbZdoAXxWmZ5HOqZaNd4TPNqJ7/0LRtDMO/wciHyEPyhPoYss9h7S3SbMivrJreJAFPyzbInd2m/advGhRebf3fCZaeidz2vYsshW3S4HeRThY1lDSwpANds69RO1RiJtCuy9SjSSt6unP9G/thqda9oCvvnaf/a8fv/9n0XzqNg+v/PRLUHf2grSy8DdRWhuilIAKGaUEztCsZmxF+wbDg+u3/dF48hykmPrBJSMbRL5uh71VqEGAqBKzYJ7GraasXb3Q+cNliMYEVCnpIAp1FlGs91ZKwBMZYw+JEDETW7814OGajTdqPj4IXZeuQWjPfhDJaSA0BSC0etkElY/Y91T992avGesDjVug+Zvj8P4lKwTvNN9JIDUDRFH5KToJ/zb6zAKrh8Xibm3DOw+pqoynXmjcAeYLFmget0LgtjZwik8GoU4CUaADkVuU6OjTvFf2pNpEZ92h/fMiWrsuVtIbILaxGTosV6H2wmWY//qb4BQRA6qoeHDP0YJKW9ZON6KCsYuIcQXZhbyCPCGtrnqE3gEBSCJiQvTCZuV1dU6ry+FxXQWkffIFLOsfAvf0XEzgRfCIS4TnKmvBU1d5zHlFYcBUM0pgx5Nzk94PVvoNxCZhszJDg8gvBefYZPDQ5ILrq9kgImNur0BA+gqo7NgNfqXVo145q54UU5mtWHDgPGSEPtegCE+guCYbE7i951JkNDiF38FDnQCphvWwbm8fzM3RHnCNSZwnpmt0/S5ByqhQzcgHSCtd5WF0gQnb9ogC/ZibJh8eXZ4Gfi9nwEJNNsSUV8Ga5jZYXPMGiITUDPGfWn6xRpVXcmt+oQ409VvAuNsE5W2d8MzaWhDqRLO4L5aeu1zKyDvmr13z69OlFRNemuxxp8i4zSI0zE3cN4tL9VbFJqkl9UvJYkl4sAiNVPHmvwGJOiw8G8t/GwAAAABJRU5ErkJggg==" alt="pressured-water icon"><span class="recipe-amount">1000</span></span> <span class="recipe-op">+</span> <span class="recipe-comp"><img src="data:image/png;base64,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" alt="molten-salt icon"><span class="recipe-amount">100</span></span></div></td><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/solar-concentrator/" title="solar-concentrator"><img src="data:image/png;base64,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" alt="solar-concentrator icon"></a></div></td><td>4 s</td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEmUlEQVR42uWWbUybVRTHEYtzE4gwDCrogDFJlmWAiDFpliUGsDF1H7Zo3OQD0QQJsEkGGIEUmV3WMnBExlo3UMbbgAnIy0I7DAy2QkHAIljaEoMUCbAIWc3o0kkE/09yl5zclK4DE2N2kl8g/3vuPec5zzn3qcf/wtbX158EYqAAPeA3sAzuACvQgRIQB7b928EPAwNw16bAR0C01cBBQAOo3QejoBIoWUXKgR7cA9SGwN7NBo8Bv5PD/gAFYI+LPS+Bk8BK9tmA5FGD72cBH1g9CHTSE88CPyDi1rzBebLfARLcDb4TWMjmXG79ACu/CdxmiU6BBiABnsT3Q7BGKrjbnQTKSfACogeDa+Bhdh18Bc6xfclkTfuw4G9QZ6Lv5frhLtCAYnAWtLFx5K2A7f+WaIddJVDNnP4GrzLNH5jJAQ1gF91H/IzEbwkceNCcJMHejYIHEqerRFeRQxUukj/JTUwMt15CHm6fswMOkQOOMO1lcJdpPS6Cf8YFf43pEvA6+19MfNKcHXKKLdpBsKCtra19TDYlOOmX78AN8BcJHsvW32SakozmHNMqnSVQxxZ/BSKmXWLaAvAlvnvAn2CdLzvxGWG6hkl0Im568EZGzEC075lm5HxTAW/nOJ/rTB/i9DZgBk9RnQYbJ1oDrQrRjwDePuHO0zFdRyZBDEJB8+rq6jN8AipSbm+myZm2DF7kruGrJHgv94q2k9tUDYLI2vMgCHh5bFRWcgfEgk83mHsRWxfT7z8X6ASIVl244Kk8c2bHcwEBIpdfP+7+37IJZf6mouKF+itXxNVVVQebmpreHR4ePjYxMeHnLAFP8DMQzLSVXzXsPZ9wOBzKpaWlwvb29ks1NTVlFoulGPr5lZWV9wuVSi9nGzO4y2JTptfr40wm08XBwcGLjY2NZSqVSm00GnULCwu6kZGRU52dnUe7u7uT+vr64uLj431pAr6s4wWzbebXjPC+CwsLD6alpX2ZkpJSjwRaEbzTbDbfGhsbG6yqqipXKBTJ1dXVZw0Gg0Iul0fT/fyIGVn3u225ublhCPQBgpTJZLJWnU6ntVqtvXjv+tHR0R+FZFCJa6hQEypTEh4e/oqzV1FMkjCB/e4mEBkZGdDS0pKE96yZm5v7AfSgF8ZnZ2eNi4uLU7jep+12u9FkMnfh6b/w8fHZ4ewc/ht+D8jYrLs0qVS6HU+eZrPZbk1OTvbNzMwMoRGtePpfBgYGLP39/dN1dXU/ZWdn1+bl5R0S/F1182lA7TZQAynYDQLAThAC4kCF8AGLiowU19bWlKvV6rbm5uabaLbe+fn5yY6OjumsrCxzYmLiaEZGRoVWq30Lyfp4uDJ28Djg7T64A5aBg+iyqKioXampqVmZmZlfFxUVNXV1dbWCGxqNRl9aWtolNCIm5DgSfDshIcHbnbn2AkdBD7ADVyb7PD8/EKWNf0cqTcffyzk5Odr09PRWYTLA8fz8/PeQnDQiIiImNDT06Ue5YEQgGiSzRq0El0EJSAWxYJtwyZyWy/0kEkk0AhwLCwvLCgkJSfL3949G0+3DUQLBrAH/c3vC47G3fwCZQMrgx/vrcwAAAABJRU5ErkJggg==" alt="pressured-steam icon"><span class="recipe-amount">1000</span></span> <span class="recipe-op">+</span> <span class="recipe-comp"><img src="data:image/png;base64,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" alt="molten-salt icon"><span class="recipe-amount">100</span></span></div></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Recipes index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

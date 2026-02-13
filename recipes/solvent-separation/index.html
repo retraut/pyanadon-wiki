@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Solvent separation - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../technologies/" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#solvent-separation" class="nav-link">Solvent separation</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#obtaining" class="nav-link">Obtaining</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="solvent-separation">Solvent separation</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAACQFBMVEUAAAD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wCkpADo6ADb2wDQ0ADCwgC/vwC7uwCtrQCnpwCcnACVlQCCggB8fABxcQBtbQBqagBmZgBhYQBMTABHRwAvLwD//wD//wD5+QD09ADw8ADk5ADg4AC3twC0tACxsQCPjwCMjABzcwBaWgBVVQBRUQBCQgA/PwA7OwA2NgAzMwApKQAjIwAeHgAZGQASEgAMDAAFBQAAAAD//wD//wD7+wDU1ADExACfnwCIiAADAwAAAAD//wD//wD8/AD29gD09ADw8ADu7gDr6wDl5QDh4QDe3gDb2wDX1wDNzQDKygDHxwC/vwC6ugC4uAC0tACtrQCnpwCkpACZmQCUlACAgAB9fQB4eABzcwBvbwBtbQBrawBoaABlZQBgYABdXQBaWgBUVABRUQBOTgBMTABISABFRQBDQwBAQAA9PQA4OAAxMQAsLAAlJQAjIwAeHgAaGgASEgANDQAICAAFBQAAAAAAAAC56FIvAAAAv3RSTlMAAQgPERQZHB8kKCswNTo+QENGTFBTV1pcX2JlaGtucXR4fICBhYiLjpGUlZeZm6Clqaywsre6vsLGyMvP0tTW2t3e4OTo7PH09vf5+fj5+fn5+fj5+fn5+fn5+fn5+fr7+/v7+vr6+vv6+/r6+/r6+vv6+/r6+vv7+/r7/P38/fz9/fz8/v////////7////+///+/v/////////////////////////+/////////////////////////////pu+GMIAAApmSURBVHja7Nf5TxNBFAdwKHiAgHKIigrVeptYEagiKCaghmhFrOAJXYQQOSsqBthWlGxfuFLUYAKCJmAUKeIBokkL8/411yU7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" alt="Solvent separation icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Recipes</td></tr>
+<tr><th>Prototype</th><td><code>recipe</code></td></tr>
+<tr><th>Internal name</th><td><code>solvent-separation</code></td></tr>
+<tr><th>Source mod(s)</th><td>pyfusionenergy</td></tr>
+<tr><th>Version(s)</th><td>pyfusionenergy 3.0.17</td></tr>
+<tr><th>Produced by</th><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/fluid-separator/" title="fluid-separator"><img src="data:image/png;base64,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" alt="fluid-separator icon"></a></div></td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>No localized description available.</p>
+<h2 id="obtaining">Obtaining</h2>
+<h3 id="crafting">Crafting</h3>
+<table class="wikitable recipe-grid-table">
+<thead>
+<tr><th>Recipe</th><th>Ingredients</th><th>Crafted in</th><th>Time</th><th>Products</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="../../recipes/solvent-separation/">Solvent separation</a></td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAQAAADZc7J/AAAC2klEQVR42qXUa0iTURgH8P+meQW1FLXEyAy0hD6EZV6yK5koQoiUCF0opBAqC9q8zSWamvc9r3O6TasPK7oQgRCV0AWEJEzDNJOU1ERDsKQm2nSnsyGCwW7u9+flvT4P7zkcDmzwhhucEgwfOOUoouAEL6QgBk6IcTssOgY/rJWvNDkgMAknsEYJKS+A1PDAN2FrmcjTLpE9JfXgLnQdKYXjInKyWFM8OLUkaSYqGg6KDh8XegV/cKrYkqmQzmiHhuEt7r4y1PwAZuSn6c7shxYO0CX2qT8K57Cs8WHj8y0/cAl2OrVBf0uhnKRILBMuq0dydJhGGOwQiKmMds1jGkwXYVntdmGupWb3IJ5BDJtagvS1MmFMuIMVZe6N31RP5ZXrGLJtzj5Y1hONTFiqOQNoJa0f2t7W8yt6RKPqq7F9+AoPWHXfz1h1Q3mbWP2OJmkrM6WNqWIVeWRsll9rAcN5WBGGxbheTS6102zzprYhXm6Opq4pnpjQoCgK0uP9qnlYfYP9cNk2DCAEXgbPxVnAbID1G4IBttFTv3kE0Yiw3CAO8P1jFLMZuC6lLqhgsogeQ6coHcC8GOt/AthlqYEXAgAm4iYAcYVxYCGNdeDe35uLCcjEPCbhAhFgeY/aik9g2TqNVCihSWI0U3e9Ya+wh5TEeLqoQCM98A4Md2GBC3/FDnVqJVTEi2bNZUYefm4Yo3KhRFkYOgGra6ESzO9XdZlSRgVUR4NkMLVQ6Bu6qJQK1Xm5WjCeNFiUAAaW/EorEeRUyJsoSEetVE75JFPyRAyDYRT+sMgV3WCmtWhuIaciXlpAMpKrCpvzE/n4eQhWHQcDEy+ldlCxVtpSoJSp+K9rJWVVOwfN5VMIhQ3VYKYETae9zNVWVhTXZ+v2dfn8Nj81IAN2qANbjtFrzm1h5c5g5wafLsJZfAf7L59xEA7wx0W85m3G+fEFOpyEBxwmhoc57tY++gcAPk44TQrc9wAAAABJRU5ErkJggg==" alt="used-solvent icon"><span class="recipe-amount">100</span></span></div></td><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/fluid-separator/" title="fluid-separator"><img src="data:image/png;base64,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" alt="fluid-separator icon"></a></div></td><td>10 s</td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAACQFBMVEUAAAD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wD//wCkpADo6ADb2wDQ0ADCwgC/vwC7uwCtrQCnpwCcnACVlQCCggB8fABxcQBtbQBqagBmZgBhYQBMTABHRwAvLwD//wD//wD5+QD09ADw8ADk5ADg4AC3twC0tACxsQCPjwCMjABzcwBaWgBVVQBRUQBCQgA/PwA7OwA2NgAzMwApKQAjIwAeHgAZGQASEgAMDAAFBQAAAAD//wD//wD7+wDU1ADExACfnwCIiAADAwAAAAD//wD//wD8/AD29gD09ADw8ADu7gDr6wDl5QDh4QDe3gDb2wDX1wDNzQDKygDHxwC/vwC6ugC4uAC0tACtrQCnpwCkpACZmQCUlACAgAB9fQB4eABzcwBvbwBtbQBrawBoaABlZQBgYABdXQBaWgBUVABRUQBOTgBMTABISABFRQBDQwBAQAA9PQA4OAAxMQAsLAAlJQAjIwAeHgAaGgASEgANDQAICAAFBQAAAAAAAAC56FIvAAAAv3RSTlMAAQgPERQZHB8kKCswNTo+QENGTFBTV1pcX2JlaGtucXR4fICBhYiLjpGUlZeZm6Clqaywsre6vsLGyMvP0tTW2t3e4OTo7PH09vf5+fj5+fn5+fj5+fn5+fn5+fn5+fr7+/v7+vr6+vv6+/r6+/r6+vv6+/r6+vv7+/r7/P38/fz9/fz8/v////////7////+///+/v/////////////////////////+/////////////////////////////pu+GMIAAApmSURBVHja7Nf5TxNBFAdwKHiAgHKIigrVeptYEagiKCaghmhFrOAJXYQQOSsqBthWlGxfuFLUYAKCJmAUKeIBokkL8/411yU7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" alt="organic-solvent icon"><span class="recipe-amount">100</span></span> <span class="recipe-op">+</span> <span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAQAAADZc7J/AAAC2klEQVR42qXUa0iTURgH8P+meQW1FLXEyAy0hD6EZV6yK5koQoiUCF0opBAqC9q8zSWamvc9r3O6TasPK7oQgRCV0AWEJEzDNJOU1ERDsKQm2nSnsyGCwW7u9+flvT4P7zkcDmzwhhucEgwfOOUoouAEL6QgBk6IcTssOgY/rJWvNDkgMAknsEYJKS+A1PDAN2FrmcjTLpE9JfXgLnQdKYXjInKyWFM8OLUkaSYqGg6KDh8XegV/cKrYkqmQzmiHhuEt7r4y1PwAZuSn6c7shxYO0CX2qT8K57Cs8WHj8y0/cAl2OrVBf0uhnKRILBMuq0dydJhGGOwQiKmMds1jGkwXYVntdmGupWb3IJ5BDJtagvS1MmFMuIMVZe6N31RP5ZXrGLJtzj5Y1hONTFiqOQNoJa0f2t7W8yt6RKPqq7F9+AoPWHXfz1h1Q3mbWP2OJmkrM6WNqWIVeWRsll9rAcN5WBGGxbheTS6102zzprYhXm6Opq4pnpjQoCgK0uP9qnlYfYP9cNk2DCAEXgbPxVnAbID1G4IBttFTv3kE0Yiw3CAO8P1jFLMZuC6lLqhgsogeQ6coHcC8GOt/AthlqYEXAgAm4iYAcYVxYCGNdeDe35uLCcjEPCbhAhFgeY/aik9g2TqNVCihSWI0U3e9Ya+wh5TEeLqoQCM98A4Md2GBC3/FDnVqJVTEi2bNZUYefm4Yo3KhRFkYOgGra6ESzO9XdZlSRgVUR4NkMLVQ6Bu6qJQK1Xm5WjCeNFiUAAaW/EorEeRUyJsoSEetVE75JFPyRAyDYRT+sMgV3WCmtWhuIaciXlpAMpKrCpvzE/n4eQhWHQcDEy+ldlCxVtpSoJSp+K9rJWVVOwfN5VMIhQ3VYKYETae9zNVWVhTXZ+v2dfn8Nj81IAN2qANbjtFrzm1h5c5g5wafLsJZfAf7L59xEA7wx0W85m3G+fEFOpyEBxwmhoc57tY++gcAPk44TQrc9wAAAABJRU5ErkJggg==" alt="blue-liquor icon"><span class="recipe-amount">50</span></span></div></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Recipes index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Lead processing - Stage 1 - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../recipes/" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#lead-processing-stage-1" class="nav-link">Lead processing - Stage 1</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#research-cost" class="nav-link">Research cost</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#unlocks" class="nav-link">Unlocks</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="lead-processing-stage-1">Lead processing - Stage 1</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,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" alt="Lead processing - Stage 1 icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Technologies</td></tr>
+<tr><th>Prototype</th><td><code>technology</code></td></tr>
+<tr><th>Internal name</th><td><code>lead-mk01</code></td></tr>
+<tr><th>Source mod(s)</th><td>pyrawores</td></tr>
+<tr><th>Version(s)</th><td>pyrawores 3.0.25</td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>No localized description available.</p>
+<h2 id="research-cost">Research cost</h2>
+<table class="wikitable tech-cost-table">
+<thead><tr><th>Science packs</th><th>Count</th><th>Time / unit</th><th>Total time</th></tr></thead>
+<tbody>
+<tr><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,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" alt="automation-science-pack icon"><span class="recipe-amount">1</span></span></div></td><td>100</td><td>45 s</td><td>4500 s</td></tr>
+</tbody>
+</table>
+
+<h2 id="unlocks">Unlocks</h2>
+<table class="wikitable tech-unlocks-table">
+<thead><tr><th>Recipe</th><th>Unlocks</th></tr></thead>
+<tbody>
+<tr><td>grade-1-lead</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../items/grade-1-lead/" title="Lead (grade 1)"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFmUlEQVR42u1XXUyTZxRGpgFlgFDa2h9KKbRfS0tLW6pQWyvFtVR+RAoyfss/tMTJRBREVIaIwJQRFeZU3JKR/QQXNe7CuOwnWbItMUt2s8SbJZvLlmyL2bKbZTdnPCeLmMUYccQr3uTk/fp97/ed5znnPOekUatrdS13bS98Ic9XXBZp7+rWP3PnbZ3hZLPdcd1ZsOPnUFv7fEe4u+OZAdnu8wc9O4r+LquqobZwN4XaO6iypp6tuqHp3oGBI7Nzb83nrKjTrnB4TU1dbVlDU8snkZd62FlLRxfVhlrIV7yLf7929jxduHyFevsH+VlRcYl1xQD4AzvbW9vbaGR0jFxuNzU2t9LQyChFenpp7/6DfL+vf4ACJbtoQ2IKLb5CBw8fXXiYwP8CoBV0arlSRYLBQNg35zvJ7fFQTV099R0aIKPZStExGyg+WUwanZ7EchXvqJUVi0Km3vAOAKRnZsIYSExsLFmsNkrL1JFCnQGnbHqTmU2Vrhlekfxj12eZbMZsC6Wla0iuSmdHyWIpRUXHUHllFfX0DdAWl4fZm+2baWdJCZlzLPcrgnuUeH9F0iFkGb8Be7FMQYkiCQwFx3WgNdlIMOeyFfoD5C3cQS6Xkzq7Oqk70vnmyCvDmqcEsfSCRjA0IdSx8UnMvrqukepaOth5foGf96qGJhp/9QzZHbkUCBTR4GA/Hejdx3Z8+OjMtWvX0p46DVhJKZLvtFlmKqmoJvSCwp272Lljm49On3udJk5PkSnHihRxkfa8vI8ikTBdmbtECwvv0e6K8rvLBlBbH4pekmTxDbAs3VNPwdpmOObrsxfmuDHFxCWSyepAGtAfOAXz82/TxOQES1ilSqXW1ub1T8W+M7J39sWGZjQgZq+3baWmcA9Nz16iLU4X63+jVMVyRJTQJ9CcGkMhkkglnBavdxtdvvTGoWVHwRso/sBXupsAALt9q5cGT0xQ/9Aw94CoNetIpNCQWKlBjbAiZi5cRDGiaCFX7h1oaGMnRz9dFvPunt7PDhw+xqE253k49KemzlFRSTlYs1ONwUIiWSolpMigDqQDIFCsaFQcofJgkMbGx6kp1PjhEysiNi5+DkWFGYCQnpycoqvXb0LrcM6O7U4PxYsV3BPStEY6NjqO2YA0cDoc+S6W6/TZc1yQuY7czx8J4PzMjOvU5Ok7sxfnfnj3/QUJms+/moczGIYPKh/XHHKpSoP+D0NkuCG5txciLTAARc1gXoA9q8Pm2DxSWVWZWREsX5qaGRpN7+JNmpqexrDhQ2mZwt0ksYxEUjnCy05seW52vD5pE7OOE8mQAo5Cgb8U1wwuKycX8oRckQ6uh+CeGno+MYkw3Lw+/xeQ6dDQkWoG4HTm34JEdILwh1Yw5Bkt1o/BDgCQVxQWwouQR69PgPNFU/KOcwCCFMSLNv2SIlf9DgCoG9iJU5O0v+8gbVKk8tzIzXPeOnZiFMB4nhT5fQKDMFlsJrPVFpu31RU25tgfMAcA6FutN4Mh2ENucI5rBpQsU32bpjUcxzfUWsNtAEbqwBp1gzpAOnVG81fpOv0N+5Z8wmyBOjwe90dLcvN6JXiIlgv2YjnrmoE4XF44BnMwZhMr1Hc8vtLfPIHy+8WVdX9V1Ia+hxO8AwCQJ74D5sg/omu22BIVqrQKrSDUFRQUuvH7AYD6ltBzxmxzGRhj6gEAGKKiof11CSIOuVip/lIkUeZIFOrDkBvmApoTzmFmwBEihyiCOdKXaTCeiXrSZbU5lHKV5naKTHk7QSS9qhayf9JlW28q0zPa8AxngFyqyvhzbeyGX9fGxt3DOZ3R4nv4G0hLslT2o2C0fP2oXvPYPiBRpLoWGeQnSeQmIdvaZbLnOh5+niyRadP1xrGNKZKu+I2iFuT/v99ATeF5ttVetfpnZnU9bv0DXiXOChjrM9kAAAAASUVORK5CYII=" alt="grade-1-lead icon"><span class="recipe-amount">1</span></span></a> <span class="recipe-op">+</span> <a class="recipe-comp-link" href="../../items/grade-2-lead/" title="Lead (grade 2)"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFQ0lEQVR42u1Xa2yTVRguRM3KurZ0bF237uvt23dpu3Zd59INd4VBGYExgwoLhotRcVMGExeViwQhXhk6ZJPJ1mU3kCyiMUu8kBhNpsaof4h/jD/QEANbguKUkAzzep7DccCcEWQafuwkT87p+c45z3Oe933PMsNMm2kz7WaazWYLsK7BYjLfw8f/Z0s2pcillQs/S8vIIJfLNRoKhz53S9L6/5Q0K9tZb7Fae905ylsPbGm68Hz7G9S4fScT4KZQJELRomLCmmknLk4tus3n8/Yvrq6mqmW1FCspp3hNDVUureECyheWUVpqBuUEL4uwWM3haRUgSdKHeYUFJMkyJy2qqCJF16iwpJTUgJ+W166gvEgheWSV8gqLKBzJ/4FtS5omcuchkIBcC4f5Lf2RKFXEqznsmVkkeRQquKsUgvhvJwuJ3ZkxbJxjNN8UucVqWYfYZrs9OBTW44acxGy10VxbKnkVnVyKRsE7C7kzSMo7jEaKVVSycNV8jypBCG+YHHHU/Po4CHAoXGho3ESr16wjScnl5MkpJspkwuCIW9XRwynuxkObt1JxWQXdv7GeKquqPr2hkKSYzGlaUD0PUhDAAcQXCbiydinFF5eDEC7w285Nd1BmtsSFOpzZcAJi+Fzzsy9QaWkZzbOYD163AEdmVh+sdwpyxB5CQNTYvJk2NawjY7KJJ2LZwkVUkJ9HkbCf3JKTr09NT6PZs2bR9n0tcAJjPn9dj1UgORDz+DyXclQFN+AbIcaeaeeEiePv0oIFFfzQ+L2rqLUzQbmam9Jt1omwOBxpFGeV8fbwl+j5WluWnTlk/+BvifcpLz75fmjou+05T5NDdiCWnBxCQIxbIbYIQWlIpcqiKN29ehUtW7oYpCCHKzwsPPYN9bRq/YPkzHaS180QdlKJq4SGct/58YD6Sus15K3q/hOvawepTT2w1pvufniuN/UactiP2GKM2/g8brqvZhEF3Zn8d6wgj2SPF3mBauBlGV9SDacgjrsXjgYJfzN2u59Z0R04DBHfojpAvoyBrn7jdb/G46+plx8bj+7nhwSCAX7jWCzKBUpZbE72kNfpIKvVTIFQmNavXglBcAzfEA6enEkW47FJlx5n2INBLwN1+TuuvOEmQwsSD288nlYlmAsBPCfKivNpSUWMIFLL8XJyWfZBHMgwxneIQ4UgMf9C3qG3r3xVbbnIeIcgYC8DtSgv02Do6FfP+fbsDST5185JN/1isM8iY3YKSbpnIrtxKOIKcpCgjy8oQ9zRwx1eEbFgFs3JuP2SIWV2F6x+1PVI9Eiwb29PoOsTcDFOYBdXJFwY36/sG+0LdtPRYN+Fp1zNp+u8dRdjUoz83gC5NB/NU+yE/JidlsThyZcpb75OheWBCSyvLUZV8Pyo9M3/fYur6aMePXHyzeAAHdRaCTcX5IOTE/EIAxZ8wxLkpx4t8esxfWCsR+36uVXZf3a3vPNsk76FY7O66Uy9vJGPt4WbRrZFtp5pzn1sBHOP+xr5WlwmoXae7/V3gxiEYwwnwYEenJMF6OLjSwLvMQwjW9vV1053qodGIAaAuD418RvQ5evkSMhdY5gH6WGtYxR7sBdn4CyUHusbGXi1GaZqWCxE1IvqWCM27RKi2hi6GQZg4ST0i29tYu0usbeOoRZnChfOXWGcWsTHQsQpkRs7xOYNEHQV6gCMp8AGsWcPxCGEf1rPYDX8UxOHnMBGkTTjUI/fsFUc9LXAF4CYOyXIzmE9IC5yHGIN/6JBTFQI2iHi2C8OHEJsATEeFCFoYXhC2C7P/O9wy7c/API7JgXdIp9OAAAAAElFTkSuQmCC" alt="grade-2-lead icon"><span class="recipe-amount">1</span></span></a></div></td></tr>
+<tr><td>lead-plate-2</td><td><div class="infobox-recipe-flow"><a class="recipe-comp-link" href="../../items/lead-plate/" title="Lead plate"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAQAAADZc7J/AAADVUlEQVR42tXRS2hcVRzH8e+5r3lkJvMiHROUoFIXVdpGAhZ8ISWzKmgZRKoQEBR3grpSKbgoBoPVClKquLKK4iKouFAXglYiirY1FLWQoCZpmmZm2nnduffOnXtvD2cRhmEKbXf9/PifxeWe/3lxK5h7oPzrgf3cnMPTTyxORXdHj56f1RhKvM017Tk3/3PJZhSTOJkFygwh3mSoXWsfLD/0D5pMR1YCkzteYw4GiVeHrHxl3i5doEeVDhUcMljEMZl8nK8ZoEG/4n2jp+yzjVIXuEKNi7jE0IgI6HHxs+wkA8Qc26Zuf0ubCaixxBoudVZxSJOgRwwLB5/EEnuG7sDaKX7Inp6Y2YGHg4WGD+QZI0NajaBhsrU78wn0E+/D3t78bTNjCDr4NPifFhs0aMqAABJ4VLEICIkx+QrvsE37Zi44k5vJIQiJsPGw1MP1SMmkMdHVHYwAGik8/j4aldimr+4dK+3iMhWWiRPRwSSkRyATARppfCCDQ5cODhrdA8WPaaNoHP3iu38JWZPVxMfAJE2BLCnixGSNUFAroxropHBzKwt9l2gdOll1ycts0FYTM8TIMcoISQx0MqrpuKwkcUIMmvsunUDRAXdj0zo4zTo6ObIYBHRlOYR06KoWBiEaYIA6hE59Or/F76ABcPLbj84xTpEYISZx1SYho8uE6mHzQIIcPUwMfJnzx+P7QENJvvz5pk2COAFgYTIqo+MDXYSMQZYcAQYeNVxsLvPLgpnVQGmtPfMVTTroslxMtW2TrBot4rJGMHDxaWEh8Iiojf/xoTDZ9l75xfuJGFfvXmeLBq4sDZMkIZs0aNFSXz089VfsiCjS589Dux3uJUmbKj1swCHAwqWGrQ5ziVW6RAjEqXCW/3T6dM64z+2kjUFdxsRAYKh7qWOrR1yngo5J7y+e5A3qIAzo93r5yD1sksFTU30cBD51teoFVmkQVb3n+RJQxAQDfio/XCdDGpuIAA+fEIMCS/xIYIeHeZc+GgPaz37vp2hjydh0VIMUAb+xSPdYmFbT+4gkDHrhkRN3IsizhYMFrHCa5qe8RAUGiQJDLDx2MGCCLsvUqbC+yCwrXL8dhbtq+6OpqBgRibM8yI0rPp2LREQl/RQ3K3s8f4xbwlXeCzvBj+B4twAAAABJRU5ErkJggg==" alt="lead-plate icon"><span class="recipe-amount">10</span></span></a></div></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Technologies index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Methanol from hydrogen - pY Modpack Wiki</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <link href="../../assets/factorio-wiki.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">pY Modpack Wiki</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../items/" class="nav-link">Items</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../entities/" class="nav-link">Entities</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../fluids/" class="nav-link">Fluids</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../" class="nav-link">Recipes</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../turd/" class="nav-link">T.U.R.D</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../technologies/" class="nav-link">Technologies</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#methanol-from-hydrogen" class="nav-link">Methanol from hydrogen</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#object-description" class="nav-link">Object description</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#obtaining" class="nav-link">Obtaining</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#see-also" class="nav-link">See also</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="methanol-from-hydrogen">Methanol from hydrogen</h1>
+<aside class="factorio-infobox">
+<div class="factorio-infobox-title">Quick Facts</div>
+<div class="factorio-infobox-image"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAjVBMVEUAAADk68HY4qfZ46nU357Q25fg6LjK14vf57a9zW/T3pyxw1TB0XbT3520xlzV4KPAz3jP3JSuwFPc5LDG1IO0x1icsDqpvErp783l7MTh6bzf57Xb5a/Y4qXR3ZnN2o/I1oTG1X7D03nB0XXA0HG+zm27zWi5y2G3yVy1yFizx1SxxVCuw0qrwEKmvDtlzoESAAAAGHRSTlMABxsnNUdRXmeFk5mntbe+xtXa4OPz8vtErmTlAAABWElEQVR42n3P2WobQRCF4XOqp2dTLEMI2ARDfJP3f6RcGJPIwRtetHXXscVgWS1Z819Wf1BdhrIKexmK2Ns4CJdxHLToRkH4hbM4BjoDJiMg/gTiaXMUcGKU6cSOgfZ7FNC0/REQLwIBNf6j+RLYybIVAMbltPoKfJtGSu6q1U95CJpu3blcULTVeXsA7LSp4C4IVunld7UPOq4b949Zyv0eCJOewSEJQIQvLmMJ6vMUhmcBRiV0BbAuZ5MECZIRrs52QbhIgGsIIKCzuAsqOCBpawRYsUIitBUAoAIANArYCrI80wESJLERa9EgLwEDNkmbyBoowPo6GCUNW2K02mdpF2geSLgPB7Bt4PNcgOUsgIQAmjHUyRcorvCnirTwnhHwrKtUAiz+BAEcDvH8d449gNer4Q/ynFc3zyrBIO4955xSepw9CYcAq4frm9vH+///7hafQ7wBSzzMj0CtjZEAAAAASUVORK5CYII=" alt="Methanol from hydrogen icon"></div>
+<table class="wikitable infobox-table">
+<tbody>
+<tr><th>Type</th><td>Recipes</td></tr>
+<tr><th>Prototype</th><td><code>recipe</code></td></tr>
+<tr><th>Internal name</th><td><code>methanol-from-hydrogen</code></td></tr>
+<tr><th>Source mod(s)</th><td>pycoalprocessing</td></tr>
+<tr><th>Version(s)</th><td>pycoalprocessing 3.0.44</td></tr>
+<tr><th>Produced by</th><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/methanol-reactor/" title="methanol-reactor"><img src="data:image/png;base64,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" alt="methanol-reactor icon"></a></div></td></tr>
+</tbody>
+</table>
+</aside>
+
+<p class="wiki-subtitle">From pY Modpack Wiki</p>
+
+<h2 id="object-description">Object description</h2>
+<p>No localized description available.</p>
+<h2 id="obtaining">Obtaining</h2>
+<h3 id="crafting">Crafting</h3>
+<table class="wikitable recipe-grid-table">
+<thead>
+<tr><th>Recipe</th><th>Ingredients</th><th>Crafted in</th><th>Time</th><th>Products</th></tr>
+</thead>
+<tbody>
+<tr><td><a href="../../recipes/methanol-from-hydrogen/">Methanol from hydrogen</a></td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFnElEQVR42u1XbUyVZRh+z3uAc+Tb8/V6+BIYXwMpBA/yJSB64Chwaozh+mFMQ0eu2Nrc2nC2obnZaGW5WtNmq61Ry/hBM2HTNpZlwjBzk6xlkiPMlos1Zkubd9d97+HdG6QjB/98tmu87/lxruu+7vu6n4P28CzmOeXxpA96PG0n3O6ej12uQ28nJOw9GBf3+O7o6OQlJW5NSdG/8vnavjaMoQuG8duoz0fDHg8NuFz0TmLiLwdiYz/Z6XA0Lwn5ZZ+v6Krff+7X5GRiXE9Koh/8frpoGHTG6xUR7yUm0sHYWNrucAzW2GyZi0Kc5/FEHUlLa5xJSvrjVkoKMaaBGxDxE0RcXrGC2Am0hfoh4q34eOqJjqYnIiNvrNG0wAORZrhciYFAYMfqQODUuuLiyfG0NLqbmkp3gNvAn0rErAvnDcNsxbGEBHGha9ky2qjrU2Walvq/yJm4qqpqcl11NVUAjeXldBNkEGCC1Ps0yOcKeBdteDkujnZDQKvdTmU22/EFD1hFRcWxuro6mkVNbS2xkPHMTCElkDLkGS24DQcmQD7HAVPAlshIqrbZaEGtKKmqOsqkwWCQYYoogYi+/HwikClyU8DfqP4qZmDEMgNHVQtmBazXdRZx+D9Jv/B6E0bd7m2vZmUNlCvy+vp6E/zOn+8KBKRaKzkESQsuqRScdLvpA9j/BoZwf0wMdakWsAAkYmweOXK8c8Lv/3kaX9BbUEDlqvKGUIiampqopaVFgHdpw2hGhlQMYsEMRMB+a/USw0MQsBcCOqOiKAwBG3RdhtEk7omJcV7x+/t4imdUH9liq4C2tjbq6Oig9vZ2eiwcljbsWbWKIFYmfxK2Yy8wufR+EOQDy5eLA6/D/udR/VYI2AQBQQio1fWbpgAmR5YlToBUdQFDpno+T0Bzc7OkoRJtGAY5iGXoznLlinwY+BaVM/pRfbfTKfY3gDyoHDBt56rvzIkUu/BUWRmpOWBSsR/VyzvSQQUQ8ExODo2BdBgYAgZU5Ux8FyAsoHFUzwLCSoAScUYGbjIpaQpLRAmwRAoCPkQbYDVHzxpDIV8D8qKiIiosLKQ3YT9X/RHwPsj7ELlvFDnjLKzvwvRvhoBNQAiAAy9o53y+J3mHS9/nC5BlE4ILaysrmVRQhncreQ6wMStLlg3yLhOPnouIMVTO5C8BsN8UUG+335J7YcQw+nh/T6t9zgKskSK/X9JQgM1XWloqxCUlJSY5wM/Siu0rV9IrqLYHgN08dJL7TpPcFMAp6NX4YGIvXgPRda5W9V2RyyBiwmXIKkDyaHExk5nk+WgPIIIQSXFmh8slVnc4HLJwwrOklr8NdvuXnDoR8LnXe+07tblEiFokgMQK16oMWHd6OlttEufm5lJ2drYAgsyZyIGDIBWE1MCFhFgggwd4zfh96nZ/z/G5BOAKNcHE6oeFxOo0KuM+p+XlCWkGFlAaLAfkGZ/JcwLmwAX7eddvtojgngft9hf5GtesB1tq6DMQcH5HFUYAXqP4XFYpYiUTjVybpClol2EYArfbLcQxyLoD5Izl6PvqiAju9Qimvfue129vXNweRIeJpFKBhRhbTDCiIsUrNRoOgXQu8TxEOByn+TbV7ndwOeS8Fh//F2eXhfRzlhUx3OFbTH7NHEesfoSAKXxxDZ4jEDFFfE9y/gGjLeQ863QewV3NRCYhsizV4gqVWAGS5QOY7G2wli22AVHAv8gdjhl8tk96vdDDU4lfrVf4ttqvwIR4lxzvcjqZVGJlnfAUvIOM8TtwnomBdO1BDqb2kdbIyEnklwllefDzVssSCQlUphWK7PanxerFODypEHIiZBKom0tBZRqQZTIR0vVGbSnOWk0LV9psJ/m+Xg/SDQyVZRWr5+5X9aK5UWWzbYEj+4DDvLvrdL2TW/Xwn9DFPP8AP0LuukAMCkgAAAAASUVORK5CYII=" alt="carbon-dioxide icon"><span class="recipe-amount">90</span></span> <span class="recipe-op">+</span> <span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAkFBMVEUAAADZ18LNyq7PzLHPzLH39/OopHbDv53t7OPHxKT08+3Cvpu1sIbPzLC5tY3l5NW5tY309O7e3Mr39/L08+3EwJ/x8OmxrIDj4dKkn2u/u5fEwJ+gm2b6+vf19fDw7+ft7OHq6d3n5dfj4dHf3cra2MLU0rnPzLDMyazIxaXEwZ/Au5i6to+1sYaxrICuqXp035HgAAAAL3RSTlMABhcuQURIWGRujJGcpKutvMvM0NHT1dbY29/w/P///////////////v///////m5QEWwAAADrSURBVHja7dJBSwJhFIXh95xPnNG0KdFq0YxW9P//VYugyAhEnPluMIgZ4a5dPXDhwjmbC5d/vyRxrKxKE5xUNXWzXF6VJ2Jf1nVT361WD5U5+FrL2QRCiFhclD8L0+uxACGheVON9K2QZnPRp5bJwc19pcMVqZgvCgIhbGHJYsYuAhLF2Wo6BGNwn9th43GabjtUPEbulCNCAUK2siyUB690b/L5bUS0RAiBLGm/4hfeU8RHjGT13JMsIRxP640AF5MhTEHaDwDPab3JiF4qMwPKYbDbkk3u3LapzRwTLgaDIglxii3rT371J5wdPUFDufFbAAAAAElFTkSuQmCC" alt="hydrogen icon"><span class="recipe-amount">150</span></span> <span class="recipe-op">+</span> <span class="recipe-comp"><img src="data:image/png;base64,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" alt="nichrome icon"><span class="recipe-amount">1</span></span></div></td><td><div class="entity-icon-grid"><a class="entity-icon-card" href="../../entities/methanol-reactor/" title="methanol-reactor"><img src="data:image/png;base64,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" alt="methanol-reactor icon"></a></div></td><td>3 s</td><td><div class="infobox-recipe-flow"><span class="recipe-comp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAjVBMVEUAAADk68HY4qfZ46nU357Q25fg6LjK14vf57a9zW/T3pyxw1TB0XbT3520xlzV4KPAz3jP3JSuwFPc5LDG1IO0x1icsDqpvErp783l7MTh6bzf57Xb5a/Y4qXR3ZnN2o/I1oTG1X7D03nB0XXA0HG+zm27zWi5y2G3yVy1yFizx1SxxVCuw0qrwEKmvDtlzoESAAAAGHRSTlMABxsnNUdRXmeFk5mntbe+xtXa4OPz8vtErmTlAAABWElEQVR42n3P2WobQRCF4XOqp2dTLEMI2ARDfJP3f6RcGJPIwRtetHXXscVgWS1Z819Wf1BdhrIKexmK2Ns4CJdxHLToRkH4hbM4BjoDJiMg/gTiaXMUcGKU6cSOgfZ7FNC0/REQLwIBNf6j+RLYybIVAMbltPoKfJtGSu6q1U95CJpu3blcULTVeXsA7LSp4C4IVunld7UPOq4b949Zyv0eCJOewSEJQIQvLmMJ6vMUhmcBRiV0BbAuZ5MECZIRrs52QbhIgGsIIKCzuAsqOCBpawRYsUIitBUAoAIANArYCrI80wESJLERa9EgLwEDNkmbyBoowPo6GCUNW2K02mdpF2geSLgPB7Bt4PNcgOUsgIQAmjHUyRcorvCnirTwnhHwrKtUAiz+BAEcDvH8d449gNer4Q/ynFc3zyrBIO4955xSepw9CYcAq4frm9vH+///7hafQ7wBSzzMj0CtjZEAAAAASUVORK5CYII=" alt="methanol icon"><span class="recipe-amount">120</span></span></div></td></tr>
+</tbody>
+</table>
+
+<h2 id="see-also">See also</h2>
+<ul>
+<li><a href="../">Recipes index</a></li>
+<li><a href="#" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">Search</a></li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../assets/wiki-filter.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
